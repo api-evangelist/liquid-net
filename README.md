@@ -1,4 +1,4 @@
-# Liquid Net
+# Liquid Network
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,129 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Liquid Net is a company surfaced via the API Evangelist harvest backlog (source: secondary-market-caplight) and added to the network as a stub for full-pipeline profiling.
-- https://liquid.net
+Liquid Network is a financial layer built on Bitcoin, offering a suite of services for digital asset issuance, settlement, and trading. Operated by Blockstream Corporation, it provides APIs for tokenization, confidential transactions, and market infrastructure. The platform targets institutions, exchanges, and developers seeking secure, fast settlement on a federated sidechain. Documentation, developer tools, and support resources are available through its website and associated developer portals.
+
+**Areas:** Bitcoin · Capital Markets · Infrastructure · Developers · Merchants
+
+## Liquid Network on APIs.io
+
+Everything profiled for Liquid Network is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/liquid-net/](https://apis.io/providers/liquid-net/)** — or go straight to one of the APIs or properties below.
+
+### APIs (1)
+
+- [Liquid Network API](https://apis.io/apis/liquid-net/liquid-net-api/) — Liquid Network API as documented publicly. Contract generated from the documentation by API Evangelist (2026-12-14); not the provider's own document.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [GetV2AssetsResponse](https://apis.io/schemas/liquid-net/liquid-net-get-v2-assets-response/)
+- [PostV2AdminAssetsAssetidActionsRequest](https://apis.io/schemas/liquid-net/liquid-net-post-v2-admin-assets-assetid-actions-request/)
+- [PostV2AssetsAssetidActionsRequest](https://apis.io/schemas/liquid-net/liquid-net-post-v2-assets-assetid-actions-request/)
+- [PostV2AssetsAssetidIconProposalsSearchRequest](https://apis.io/schemas/liquid-net/liquid-net-post-v2-assets-assetid-icon-proposals-search-request/)
+- [PostV2AssetsResponse](https://apis.io/schemas/liquid-net/liquid-net-post-v2-assets-response/)
+- [PutV2AdminAssetsAssetidAnnotationsRequest](https://apis.io/schemas/liquid-net/liquid-net-put-v2-admin-assets-assetid-annotations-request/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Liquid Net Context](https://apis.io/jsonld/liquid-net/liquid-net-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Liquid Network API Rules](https://apis.io/rules/liquid-net/liquid-net-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Liquid Network Authentication](https://apis.io/security/liquid-net/liquid-net-authentication/)
+- [Liquid Network Domain Security](https://apis.io/security/liquid-net/liquid-net-domain-security/)
+
+#### OAuth scopes (1)
+
+The permissions the API asks for.
+
+- [Liquid Network Scopes](https://apis.io/scopes/liquid-net/liquid-net-scopes/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://liquid.net)
+- [Documentation](https://docs.liquid.net/)
+- [Getting started](https://liquid.net/bootcamp)
+- [API reference](https://docs.liquid.net/)
+- [Support](https://help.blockstream.com/liquid-network)
+- [Changelog](https://github.com/ElementsProject/elements/releases)
+- [Blog](https://blog.liquid.net/)
+- [Terms of service](https://blockstream.com/terms/)
+- [Privacy policy](https://blockstream.com/privacy/)
+- [GitHub](https://github.com/Blockstream)
+
+## API Evangelist rating
+
+**Kin Score 48.7** — developing · rubric 0.30.0 · scored 2026-12-14
+
+| Facet | Score |
+|---|---|
+| Discoverability | 66.1 |
+| Contract quality | 53.5 |
+| Contract governance | 79.1 |
+| Operational transparency | 26.2 |
+| Developer ergonomics | 57.1 |
+| Access clarity | 17.0 |
+
+**Agent readiness 18.2** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 25.9** — Payments
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/liquid-net/](https://apis.io/providers/liquid-net/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Liquid Network: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/liquid-net/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
